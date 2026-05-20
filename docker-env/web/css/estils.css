@@ -1,0 +1,146 @@
+/* Reset básico */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f6f9;
+}
+
+/* HEADER */
+header {
+    background-color: #1e293b;
+    padding: 15px;
+    color: white;
+    text-align: center;
+}
+
+/* NAV */
+nav {
+    background-color: #334155;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+/* CONTENIDO */
+.container {
+    width: 90%;
+    margin: 20px auto;
+}
+
+/* TITULOS */
+h2 {
+    color: #1e293b;
+}
+
+/* BOTONES */
+a {
+    text-decoration: none;
+}
+
+a[href*="nou"] {
+    display: inline-block;
+    background-color: #22c55e;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+a[href*="nou"]:hover {
+    background-color: #16a34a;
+}
+
+/* TABLAS */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+}
+
+th {
+    background-color: #1e293b;
+    color: white;
+    padding: 10px;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background-color: #f1f5f9;
+}
+
+/* BOTONES ACCIONES */
+td a {
+    padding: 5px 8px;
+    border-radius: 4px;
+    color: white;
+}
+
+td a[href*="editar"] {
+    background-color: #3b82f6;
+}
+
+td a[href*="editar"]:hover {
+    background-color: #2563eb;
+}
+
+td a[href*="borrar"] {
+    background-color: #ef4444;
+}
+
+td a[href*="borrar"]:hover {
+    background-color: #dc2626;
+}
+
+/* FORMULARIOS */
+form {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+    width: 400px;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #3b82f6;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    width: 100%;
+}
+
+button:hover {
+    background-color: #2563eb;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+    background-color: #1e293b;
+    color: white;
+}
