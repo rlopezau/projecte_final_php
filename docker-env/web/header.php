@@ -10,6 +10,7 @@
     <h1>🏆 Gestor de Torneig</h1>
 </header>
 
+
 <nav>
     <a href="index.php">Inici</a>
     <a href="equips.php">Equips</a>

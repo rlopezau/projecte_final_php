@@ -10,6 +10,7 @@ $sql = "SELECT jugadors.*, equips.nom AS equip_nom
 $result = $conn->query($sql);
 ?>
 
+
 <h2>Llista de Jugadors</h2>
 
 <a href="nou_jugador.php">➕ Afegir nou jugador</a>

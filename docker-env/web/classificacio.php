@@ -2,7 +2,6 @@
 include 'db.php';
 include 'header.php';
 
-// Consulta para calcular clasificación
 $sql = "
 SELECT 
     e.id,

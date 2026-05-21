@@ -8,6 +8,7 @@ Posició: <input type="text" name="posicio"><br>
 Dorsal: <input type="number" name="dorsal"><br>
 Data naixement: <input type="date" name="data_naix"><br>
 
+
 Equip:
 <select name="id_equip">
 <?php

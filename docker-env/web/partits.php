@@ -13,6 +13,7 @@
 <th>Accions</th>
 </tr>
 
+
 <?php
 $sql = "SELECT p.*, 
 e1.nom as local, 

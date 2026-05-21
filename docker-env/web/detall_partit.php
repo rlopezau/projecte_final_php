@@ -8,6 +8,7 @@ JOIN equips e1 ON p.id_equip_local=e1.id
 JOIN equips e2 ON p.id_equip_visit=e2.id
 WHERE p.id=$id";
 
+
 $p = $conn->query($sql)->fetch_assoc();
 ?>
 

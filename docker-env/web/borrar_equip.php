@@ -2,7 +2,6 @@
 
 $id = $_GET['id'];
 
-// comprovar jugadors
 $j = $conn->query("SELECT id FROM jugadors WHERE id_equip=$id");
 
 // comprovar partits

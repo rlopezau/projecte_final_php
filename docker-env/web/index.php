@@ -9,6 +9,7 @@ include 'header.php';
 // TOTAL EQUIPS
 $equips = $conn->query("SELECT COUNT(*) as total FROM equips")->fetch_assoc()['total'];
 
+
 // TOTAL JUGADORS
 $jugadors = $conn->query("SELECT COUNT(*) as total FROM jugadors")->fetch_assoc()['total'];
 

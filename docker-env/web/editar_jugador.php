@@ -5,6 +5,7 @@ $res = $conn->query("SELECT * FROM jugadors WHERE id=$id");
 $j = $res->fetch_assoc();
 ?>
 
+
 <form method="POST">
 <input type="text" name="nom" value="<?= $j['nom'] ?>"><br>
 

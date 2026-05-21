@@ -5,6 +5,7 @@ $res = $conn->query("SELECT * FROM equips WHERE id=$id");
 $e = $res->fetch_assoc();
 ?>
 
+
 <h2>Editar equip</h2>
 
 <form method="POST">

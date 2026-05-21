@@ -6,6 +6,7 @@ $sql = "SELECT * FROM equips";
 $result = $conn->query($sql);
 ?>
 
+
 <h2>Llista d'Equips</h2>
 
 <a href="nou_equip.php">➕ Afegir nou equip</a>

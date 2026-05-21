@@ -8,6 +8,7 @@ Ciutat: <input type="text" name="ciutat" required><br>
 Any fundació: <input type="number" name="any"><br>
 Colors: <input type="text" name="colors"><br>
 
+
 <button type="submit">Guardar</button>
 </form>
 
